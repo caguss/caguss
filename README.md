@@ -27,7 +27,7 @@ Apple Watch(watchOS)와 iPhone, 소개 웹을 함께 둔 개인 비서 앱입니
 Git 저장소의 특정 커밋을 기준으로 코드 질문, 회귀 시험, 개선안 검토와 승인을 한곳에서 처리하는 Windows 데스크톱 앱입니다. 제조 소프트웨어의 QA 제보를 코드와 실행 증거에 연결하려고 만들었습니다. AI는 의심 코드와 재현 조건을 좁히고, 고정한 커밋을 별도 사본으로 실행해 기대값과 일치하는지 확인한 뒤 개선안을 넘깁니다. C#·WinForms에 WebView2 화면과 Unity 3D 사무실을 붙였습니다.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[QA 제보] --> B[Git 커밋 고정]
     B --> C[AI 분석과 재현 조건 정리]
     C --> D[독립 실행과 기대값 대조]
